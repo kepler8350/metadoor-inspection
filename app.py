@@ -562,7 +562,7 @@ function printRegularReports(){
       if(isMH)return sc2('\uc774&nbsp;&nbsp;\ubbf8&nbsp;&nbsp;\ud604',MHSIGN);
       return sc2('\uc774&nbsp;&nbsp;\uc21c&nbsp;&nbsp;\uaddc',YSIGN);
     }
-    function getConfSub(gc,d,l){return gc.confSub==='loc'?d+' '+l:'\ubd80\uc0b0\uc2dc\uccad 15\ubd84\ub3c4\uc2dc\uacfc';}
+    function getConfSub(gc,d,l){return gc.confSub==='loc'?d+' '+l:'\ubd80\uc0b0\uc2dc\uccad \uc0dd\ud65c\uad8c\uacf5\uac04\uacc4\ud68d\uacfc';}
     function getConfName(gc){return gc.confName==='sign'?'<span style="padding-left:4em">(\uc11c\uba85)</span>':'\ud55c&nbsp;&nbsp;\ucda9&nbsp;&nbsp;\uc2b9 (\uc778)';}
     Promise.all([
       fetch('/api/regular?year='+curYear+'&month='+curMonth).then(r=>r.json()),
@@ -667,7 +667,7 @@ function showRptSettings(){
     <label style="display:block;margin-bottom:6px"><b>확인자 소속</b></label>
     <select id="aCfgSub" style="width:100%;padding:4px;margin-bottom:8px">
       <option value="loc" ${a.confSub==='loc'?'selected':''}>들락날락명</option>
-      <option value="city" ${a.confSub==='city'?'selected':''}>부산시청 15분도시과</option>
+      <option value="city" ${a.confSub==='city'?'selected':''}>부산시청 생활권공간계획과</option>
     </select>
     <label style="display:block;margin-bottom:6px"><b>확인자 이름</b></label>
     <select id="aCfgName" style="width:100%;padding:4px">
@@ -686,7 +686,7 @@ function showRptSettings(){
     <label style="display:block;margin-bottom:6px"><b>확인자 소속</b></label>
     <select id="bCfgSub" style="width:100%;padding:4px;margin-bottom:8px">
       <option value="loc" ${b.confSub==='loc'?'selected':''}>들락날락명</option>
-      <option value="city" ${b.confSub==='city'?'selected':''}>부산시청 15분도시과</option>
+      <option value="city" ${b.confSub==='city'?'selected':''}>부산시청 생활권공간계획과</option>
     </select>
     <label style="display:block;margin-bottom:6px"><b>확인자 이름</b></label>
     <select id="bCfgName" style="width:100%;padding:4px">
