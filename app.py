@@ -341,10 +341,10 @@ function printRemoteReports(){
         p+='<tr><td colspan="2">마이크</td><td class="qty">1</td><td class="cont" colspan="2">'+gs(['디지털사이니지>마이크'])+'</td></tr>';
         p+='<tr><td class="cat" rowspan="2">체험형콘텐츠</td><td colspan="2">소프트웨어</td><td class="qty">1</td><td rowspan="2" class="cont" colspan="2">'+gs(['체험형콘텐츠>소프트웨어','체험형콘텐츠>콘텐츠재생'])+'</td></tr>';
         p+='<tr><td colspan="2">콘텐츠 재생</td><td class="qty">1</td></tr>';
-        p+='<tr><td class="cat">통신관리</td><td colspan="2">연결상태</td><td class="qty">1</td><td class="cont" colspan="2">'+gs(['통신관리>연결상태'])+'</td></tr>';
-        p+='<tr><td class="cat">전원관리</td><td colspan="2">공급상태</td><td class="qty">1</td><td class="cont" colspan="2">'+gs(['전원관리>공급상태'])+'</td></tr>';
-        p+='<tr><td class="cat">안전관리</td><td colspan="2">분리/탈락 등</td><td class="qty">1</td><td class="cont" colspan="2">'+gs(['안전관리>분리/탈락 등'])+'</td></tr>';
-        p+='<tr><td class="cat" rowspan="3">통합관리 CMS</td><td colspan="2">CMS 시스템</td><td class="qty">1</td><td rowspan="3" class="cont" colspan="2">'+gs(['통합관리 CMS>CMS 시스템','통합관리 CMS>장비 운영','통합관리 CMS>콘텐츠 운영'])+'</td></tr>';
+        p+='<tr><td class="cat">통신관리</td><td colspan="2">연결상태</td><td class="qty">1</td><td class="cont" colspan="2">'+gs(['통신관리>연결상태','통신관리>인터넷연결','통신관리>네트워크','통신관리>원격접속'])+'</td></tr>';
+        p+='<tr><td class="cat">전원관리</td><td colspan="2">공급상태</td><td class="qty">1</td><td class="cont" colspan="2">'+gs(['전원관리>공급상태','전원관리>전원공급','전원관리>UPS','전원관리>절전기능'])+'</td></tr>';
+        p+='<tr><td class="cat">안전관리</td><td colspan="2">분리/탈락 등</td><td class="qty">1</td><td class="cont" colspan="2">'+gs(['안전관리>분리/탈락 등','안전관리>발열','안전관리>외관','안전관리>비상시스템'])+'</td></tr>';
+        p+='<tr><td class="cat" rowspan="3">통합관리 CMS</td><td colspan="2">CMS 시스템</td><td class="qty">1</td><td rowspan="3" class="cont" colspan="2">'+gs(['통합관리 CMS>CMS 시스템','통합관리 CMS>장비 운영','통합관리 CMS>콘텐츠 운영','통합관리CMS>CMS서버','통합관리CMS>콘텐츠동기화','통합관리CMS>원격제어'])+'</td></tr>';
         p+='<tr><td colspan="2">장비 운영</td><td class="qty">1</td></tr>';
         p+='<tr><td colspan="2">콘텐츠 운영</td><td class="qty">1</td></tr>';
         p+='<tr><td class="cat">점검의곬</td><td colspan="5" class="opinion"></td></tr>';
